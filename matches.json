@@ -495,17 +495,6 @@
     "saving": 0.74
   },
   {
-    "goisco_id": 3280820502628,
-    "goisco_name": "Lysol Disinfectant Spray, Crisp Linen Scent, 12.5 oz",
-    "goisco_price": 18.94,
-    "mangusa_id": 60641,
-    "mangusa_name": "Lysol Disinfectante spray crisp linen 12.5oz",
-    "mangusa_price": 18.95,
-    "score": 0.915,
-    "cheaper": "goisco",
-    "saving": 0.01
-  },
-  {
     "goisco_id": 7004883058866,
     "goisco_name": "S. Pellegrino Sparkling Water , 750 ml",
     "goisco_price": 4.2,
@@ -658,6 +647,17 @@
     "score": 0.871,
     "cheaper": "goisco",
     "saving": 0.5
+  },
+  {
+    "goisco_id": 3280820502628,
+    "goisco_name": "Lysol Disinfectant Spray, Crisp Linen Scent, 12.5 oz",
+    "goisco_price": 18.94,
+    "mangusa_id": 60643,
+    "mangusa_name": "Lysol Disinfectante spray crisp linen 12.5oz (1 piece)",
+    "mangusa_price": 18.95,
+    "score": 0.869,
+    "cheaper": "goisco",
+    "saving": 0.01
   },
   {
     "goisco_id": 9407819022579,
@@ -834,17 +834,6 @@
     "score": 0.844,
     "cheaper": "mangusa",
     "saving": 2.2
-  },
-  {
-    "goisco_id": 7549204234483,
-    "goisco_name": "Lysol Disinfectant Spray, Crisp Linen, 3-Pack, 3 x 19 oz",
-    "goisco_price": 55.78,
-    "mangusa_id": 60641,
-    "mangusa_name": "Lysol Disinfectante spray crisp linen 12.5oz",
-    "mangusa_price": 18.95,
-    "score": 0.842,
-    "cheaper": "mangusa",
-    "saving": 36.83
   },
   {
     "goisco_id": 7109952405682,
