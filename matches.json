@@ -16,10 +16,10 @@
     "goisco_price": 21.97,
     "mangusa_id": 34182,
     "mangusa_name": "Nika White rice 20 lb",
-    "mangusa_price": 21.97,
+    "mangusa_price": 24.95,
     "score": 1.0,
-    "cheaper": "equal",
-    "saving": 0.0
+    "cheaper": "goisco",
+    "saving": 2.98
   },
   {
     "goisco_id": 3281560141924,
@@ -324,10 +324,10 @@
     "goisco_price": 10.97,
     "mangusa_id": 34182,
     "mangusa_name": "Nika White rice 20 lb",
-    "mangusa_price": 21.97,
+    "mangusa_price": 24.95,
     "score": 0.952,
     "cheaper": "goisco",
-    "saving": 11.0
+    "saving": 13.98
   },
   {
     "goisco_id": 7105055654066,
@@ -621,10 +621,10 @@
     "goisco_price": 5.59,
     "mangusa_id": 34182,
     "mangusa_name": "Nika White rice 20 lb",
-    "mangusa_price": 21.97,
+    "mangusa_price": 24.95,
     "score": 0.884,
     "cheaper": "goisco",
-    "saving": 16.38
+    "saving": 19.36
   },
   {
     "goisco_id": 7678636359923,
